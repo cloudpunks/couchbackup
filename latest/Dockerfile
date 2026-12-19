@@ -2,7 +2,7 @@ FROM ghcr.io/cloudpunks/alpine:3.24@sha256:87f765f830a35d0161b89035eb6254e20bb2d
 ENTRYPOINT [""]
 
 # renovate: datasource=npm depName=@cloudant/couchbackup
-ENV COUCHBACKUP_VERSION=2.11.21
+ENV COUCHBACKUP_VERSION=2.11.22
 
 RUN apk update && \
   apk upgrade && \
